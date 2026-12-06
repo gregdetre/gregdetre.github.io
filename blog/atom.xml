@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://www.gregdetre.com/blog/</id>
   <title>Greg Detre</title>
-  <updated>2025-09-25T00:52:25.120133+01:00</updated>
+  <updated>2026-12-06T23:40:21.705529+02:00</updated>
   <link href="https://www.gregdetre.com/blog/" rel="alternate"/>
   <link href="https://www.gregdetre.com/blog/atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -302,7 +302,7 @@
   <entry>
     <id>https://www.gregdetre.com/blog/the-iphone-apps-my-cold-dead-hands-would-cling-most-rigidly-to/</id>
     <title>The iPhone apps my cold, dead hands would cling most rigidly to</title>
-    <updated>2025-08-25T14:33:29.252176+00:00</updated>
+    <updated>2025-08-25T14:33:29.252175+00:00</updated>
     <content type="html">&lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;a href="http://www.instapaper.com/"&gt;Instapaper&lt;/a&gt; - combine this with the &lt;a href="https://chrome.google.com/extensions/detail/fldildgghjoohccppflaohodcnmlacpb"&gt;Instachrome&lt;/a&gt; extension, and whenever I see a webpage I want to read later, it'll be waiting with me as I wait for a train&lt;/p&gt;
