@@ -14,18 +14,20 @@ Greg Detre
     <meta name="generator" content="gdwebgen" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <meta name="description" content="Greg Detre's personal website" />
+    
+    <meta name="description" content="Building a stateful Slack chatbot in two days taught us that representing conversational logic as data rather than code opens exciting possibilities—despite our demo day disaster." />
     
     <link rel="alternate" type="application/rss+xml" title="RSS" href="/blog/rss.xml">
     
     <meta property="og:site_name" content="Greg Detre" />
     <meta name="twitter:site" content="Greg Detre" />
     <link rel="stylesheet" href="/static/css/base.css">
+    <script defer src="/static/js/vendor/floating-ui/floating-ui.core.umd.min.js"></script>
+    <script defer src="/static/js/vendor/floating-ui/floating-ui.dom.umd.min.js"></script>
+    <script defer src="/static/js/dates.js" data-timezone="Europe/London"></script>
     
 <link rel="canonical" href="https://medium.com/we-are-big-health/chatbots-from-rogerian-psychotherapists-to-cognitive-behavioral-therapists-237c2ee3cfb6">
 
-
-<meta name="description" content="Building a stateful Slack chatbot in two days taught us that representing conversational logic as data rather than code opens exciting possibilities—despite our demo day disaster." />
 <meta property="og:description" content="Building a stateful Slack chatbot in two days taught us that representing conversational logic as data rather than code opens exciting possibilities—despite our demo day disaster." />
 <meta name="twitter:description" content="Building a stateful Slack chatbot in two days taught us that representing conversational logic as data rather than code opens exciting possibilities—despite our demo day disaster." />
 
@@ -65,6 +67,7 @@ Greg Detre
     </div>
     
 
+    <div class="site-header">
     
 <nav aria-label="Breadcrumb">
     <ol class="breadcrumb">
@@ -98,7 +101,7 @@ Greg Detre
 
 
     
-    <div class="nav_menu" <p>
+    <div class="nav_menu">
         
         <a href="/about">About</a>
         
@@ -106,9 +109,9 @@ Greg Detre
         
         <a href="/consulting">Consulting</a>
         
-        </p>
     </div>
     
+    </div>
 
     <div id="main">
         
@@ -142,7 +145,7 @@ Greg Detre
 
 
 
-<html><body><p><em>[Reposted from https://medium.com/we-are-big-health/chatbots-from-rogerian-psychotherapists-to-cognitive-behavioral-therapists-237c2ee3cfb6]</em></p>
+<p><em>[Reposted from https://medium.com/we-are-big-health/chatbots-from-rogerian-psychotherapists-to-cognitive-behavioral-therapists-237c2ee3cfb6]</em></p>
 <p>I've been obsessed by chatbots ever since I first played around with an Eliza clone that shipped with my Soundblaster sound card at the age of 12. I taught myself to program because I so badly wanted to build a chatbot of my own. My first efforts were very simple - they matched keywords in the user's input, and picked at random from a bag of canned responses. It worked as well as you'd expect.</p>
 <p>The more I scratched at this problem over the years, <a href="/2006/04/18/the-turing-tournament-a-proposal-for-a-reformulation-of-the-turing-test/">the deeper I realized it to be</a>. Even as we recognise the deficiencies of the Turing Test, we must also recognise its genius - it is a necessary but not sufficient test of intelligence. In other words, it's just too dang hard and too specific (see <a href="http://lead.u-bourgogne.fr/people/french/turing.pdf">Robert French's brilliant 'Subcognition and the Limits of the Turing Test'</a>).</p>
 <p>So, with a familiar sense of futility and excitement, I joined forces with Helena, Jess and Brandon to build a Slack-chatbot version of Sleepio's The Prof in our first Hackathon. We had two days from start to finish.</p>
@@ -186,7 +189,7 @@ Greg Detre
 <li>
 <p>In the future, I'd love to try using TensorBoard. It's interactive, and deals really well with collapsing detail (so that you can see the high level but burrow down a path if you want to), but it would have been too much work to figure out how to decouple TensorBoard from TensorFlow objects for use with arbitrary inputs.</p>
 </li>
-</ul></body></html>
+</ul>
 
 
 <br />
@@ -300,16 +303,7 @@ Greg Detre
 
 <p>
     <i>
-        <span title="The date this page was first made public.">First published</span>: 2016-Feb-16
-    </i>
-</p>
-
-
-<p>
-    <i>
-        <span
-            title="The most recent time the content was edited (which could be before the page was actually published).">Last
-            updated</span>: 2025-Aug-25
+        <span title="The date this page was first made public.">First published</span>: <time class="site-date" datetime="2016-02-16" title="Tuesday 16 February 2016">16 Feb 2016</time>
     </i>
 </p>
 

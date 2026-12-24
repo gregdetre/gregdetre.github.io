@@ -374,8 +374,57 @@ li {
     font-variant: all-small-caps;
     color: #9a9a9a;
     margin-left: 8px;
-    cursor: help;
+    white-space: nowrap;
     opacity: 0.9;
+}
+
+/* Dates with a tooltip: see dates.js */
+.date-button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    /* A bigger touch target, without moving the text around it */
+    padding: 0.5em;
+    margin: -0.5em;
+    cursor: help;
+    text-decoration: underline dotted rgba(199, 180, 248, 0.6);
+    text-underline-offset: 0.25em;
+}
+
+.date-button:hover {
+    color: var(--hover-highlight-colour);
+}
+
+.date-button:focus-visible {
+    outline: 2px solid var(--highlight-colour);
+    outline-offset: -2px;
+    border-radius: 6px;
+}
+
+.date-tooltip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1100;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: calc(100vw - 20px);
+    padding: 10px 14px;
+    background: #222;
+    border: 1px solid rgba(199, 180, 248, 0.35);
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+    color: var(--almost-white);
+    font-size: 1rem;
+    line-height: 1.4;
+    text-align: left;
+}
+
+.date-tooltip-time {
+    font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
+    font-size: 0.75rem;
+    color: #b8b8b8;
 }
 
 /* Feed icon link (compact, inline, consistent with theme) */
@@ -629,27 +678,35 @@ a:active {
     /* Slightly more visible when active */
 }
 
+/* Breadcrumb on the left, menu on the right. The menu moves to a second row if both don't fit. */
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    /* The negative margin tucks the header into the padding at the top of #main */
+    margin: 5px 10px -36px 10px;
+    row-gap: 8px;
+    position: relative;
+    z-index: 1000;
+}
+
 /* Navigation Menu */
 .nav_menu,
 .breadcrumb {
-    position: absolute;
-    /* top: 10px worked when there was no wide-img-header */
-    top: 15px;
     font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
     font-variant: all-small-caps;
     font-weight: 200;
     /* color: var(--light-grey-text); */
     font-size: 1em;
-    z-index: 1000;
     line-height: 1;
 }
 
 .nav_menu {
-    right: 10px;
+    margin-left: auto;
 }
 
 .breadcrumb {
-    left: 10px;
+    text-align: left;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -742,15 +799,14 @@ blockquote {
     }
 }
 
-@media all and (max-width: 654px) {
-
-    .nav_menu,
-    .breadcrumb {
-        position: absolute;
-    }
-}
-
 @media all and (max-width: 520px) {
+    .site-header {
+        margin-bottom: -32px;
+    }
+
+    .breadcrumb a {
+        padding: 3px 5px;
+    }
 
     .nav_menu,
     .breadcrumb,
