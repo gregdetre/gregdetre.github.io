@@ -1,5 +1,5 @@
 // Turns every <time class="site-date"> from time_tag() (utils/display_dates.py) into "3d ago", with a
-// tooltip showing the title's exact date. Without JavaScript, the absolute date and title remain.
+// tooltip showing the title's exact dates. Without JavaScript, the absolute date and title remain.
 // The behaviour follows Tooltip.tsx in spideryarn/reading2, on the same positioning library.
 (function () {
     const MINUTE = 60 * 1000;
@@ -67,12 +67,15 @@
         return el;
     }
 
-    // `exact` is "Monday 1 July 2024, 14:30 BST (UTC+01:00)", without the time if that isn't known
-    function tooltipContent(exact) {
-        const [date, time] = exact.split(', ');
-        const content = [element('div', 'date-tooltip-date', date)];
-        if (time) content.push(element('div', 'date-tooltip-time', time));
-        return content;
+    // Each line is "Monday 1 July 2024, 14:30 BST (UTC+01:00)", perhaps with "Label: " before it
+    // and without the time if that isn't known
+    function tooltipRow(line) {
+        const [, label, date, time] = line.match(/^(?:(.*?): )?([^,]*)(?:, (.*))?$/);
+        const row = element('div', 'date-tooltip-row', '');
+        if (label) row.append(element('div', 'date-tooltip-label', label));
+        row.append(element('div', 'date-tooltip-date', date));
+        if (time) row.append(element('div', 'date-tooltip-time', time));
+        return row;
     }
 
     function open(button, byClick) {
@@ -81,7 +84,7 @@
         if (current === button) return;
         close();
         current = button;
-        tip.replaceChildren(...tooltipContent(button.dataset.exact));
+        tip.replaceChildren(...button.dataset.exact.split('\n').map(tooltipRow));
         tip.hidden = false;
         stopPositioning = autoUpdate(button, tip, async () => {
             const { x, y } = await computePosition(button, tip, {
@@ -139,7 +142,7 @@
         const datetime = button.parentElement.getAttribute('datetime');
         const text = relativeDate(datetime, new Date(), siteTimeZone) || button.dataset.absolute;
         button.textContent = text;
-        button.setAttribute('aria-label', text + '. ' + button.dataset.exact);
+        button.setAttribute('aria-label', text + '. ' + button.dataset.exact.replaceAll('\n', '. '));
     }
 
     function init() {

@@ -421,10 +421,19 @@ li {
     text-align: left;
 }
 
+.date-tooltip-row + .date-tooltip-row {
+    margin-top: 8px;
+}
+
+.date-tooltip-label,
 .date-tooltip-time {
     font-family: 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
     font-size: 0.75rem;
     color: #b8b8b8;
+}
+
+.date-tooltip-label {
+    color: var(--highlight-colour);
 }
 
 /* Feed icon link (compact, inline, consistent with theme) */
