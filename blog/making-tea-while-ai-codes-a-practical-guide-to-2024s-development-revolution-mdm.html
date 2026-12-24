@@ -845,30 +845,30 @@
 <h4 id="adding-required-columns">Adding Required Columns</h4>
 <p>Three-step process to avoid nulls (see <code>migrations/004_fix_sourcedir_language.py</code>):</p>
 <p>Make it required and remove default</p>
-<div class="codehilite"><pre><span></span><code>migrator.sql(&quot;ALTER TABLE table ALTER COLUMN new_field SET NOT NULL&quot;)
-migrator.sql(&quot;ALTER TABLE table ALTER COLUMN new_field DROP DEFAULT&quot;)
+<div class="codehilite"><pre><span></span><code>migrator.sql("ALTER TABLE table ALTER COLUMN new_field SET NOT NULL")
+migrator.sql("ALTER TABLE table ALTER COLUMN new_field DROP DEFAULT")
 </code></pre></div>
 
 <p>Fill existing rows</p>
-<div class="codehilite"><pre><span></span><code>database.execute_sql(&quot;UPDATE table SET new_field = &#39;value&#39;&quot;)
+<div class="codehilite"><pre><span></span><code>database.execute_sql("UPDATE table SET new_field = 'value'")
 </code></pre></div>
 
 <p>Add column as nullable with a default value</p>
 <div class="codehilite"><pre><span></span><code>migrator.add_columns(
     Model,
-    new_field=CharField(max_length=2, default=&quot;el&quot;),
+    new_field=CharField(max_length=2, default="el"),
 )
 </code></pre></div>
 
 <h4 id="managing-indexes">Managing Indexes</h4>
 <p>Create new index:</p>
 <div class="codehilite"><pre><span></span><code>migrator.sql(
-    &#39;CREATE UNIQUE INDEX new_index_name ON table (column1, column2);&#39;
+    'CREATE UNIQUE INDEX new_index_name ON table (column1, column2);'
 )
 </code></pre></div>
 
 <p>Drop existing index if needed:</p>
-<div class="codehilite"><pre><span></span><code>migrator.sql(&#39;DROP INDEX IF EXISTS &quot;index_name&quot;;&#39;)
+<div class="codehilite"><pre><span></span><code>migrator.sql('DROP INDEX IF EXISTS "index_name";')
 </code></pre></div>
 
 <h4 id="model-definitions-in-migrations">Model Definitions in Migrations</h4>
@@ -881,10 +881,10 @@ class MyModel(BaseModel):
     field = CharField()
 
     class Meta:
-        table_name = &quot;my_table&quot;
+        table_name = "my_table"
 
 # Then use the model class, not string name:
-migrator.drop_columns(MyModel, [&quot;field&quot;])
+migrator.drop_columns(MyModel, ["field"])
 </code></pre></div>
 
 <p>Note: No need to bind models to database - they're just used for schema definition.</p>

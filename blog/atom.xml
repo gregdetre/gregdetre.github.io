@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://www.gregdetre.com/blog/</id>
   <title>Greg Detre</title>
-  <updated>2026-12-24T15:44:10.989787+00:00</updated>
+  <updated>2026-12-24T23:50:59.981600+00:00</updated>
   <link href="https://www.gregdetre.com/blog/" rel="alternate"/>
   <link href="https://www.gregdetre.com/blog/atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -89,7 +89,7 @@
 &lt;/li&gt;
 &lt;li&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;social&lt;/strong&gt;, i.e. what we can learn from the behaviour of other users, e.g. &lt;em&gt;"other users like &lt;/em&gt;&lt;em&gt;you&lt;/em&gt;&lt;em&gt; liked &lt;/em&gt;&lt;em&gt;this&lt;/em&gt;&lt;em&gt;"&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;social&lt;/strong&gt;, i.e. what we can learn from the behaviour of other users, e.g. &lt;em&gt;"other users like &lt;strong&gt;you&lt;/strong&gt; liked &lt;strong&gt;this&lt;/strong&gt;"&lt;/em&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/li&gt;
 &lt;li&gt;
@@ -128,7 +128,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;</content>
     <link href="https://www.gregdetre.com/blog/product-idea-an-episode-focused-podcast-player/"/>
-    <summary>Podcast apps still think in terms of *shows*, but what if they recommended the best *episodes* instead—using AI to parse transcripts and behavioural data to surface hidden gems across the entire medium?</summary>
+    <summary>Podcast apps still think in terms of shows, but what if they recommended the best episodes instead—using AI to parse transcripts and behavioural data to surface hidden gems across the entire medium?</summary>
     <published>2025-08-17T09:00:00+01:00</published>
   </entry>
   <entry>
@@ -154,7 +154,7 @@
 &lt;p&gt;I don’t know whether it’s helpful to create division by calling people out. On balance I think it is more important to point out that we are blurring what I believe should be a clear line in the sand, and to stand publicly on one side of it.&lt;/p&gt;
 &lt;p&gt;see &lt;a href="https://www.linkedin.com/posts/gregdetre_there-is-a-new-version-of-grok-the-elon-activity-7348708765765963777-_JOK/?utm_source=share&amp;amp;utm_medium=member_desktop&amp;amp;rcm=ACoAAAF1wDIBUoRgjztIGLcmp5W_rk7loyfkMx0"&gt;LinkedIn post &amp;amp; responses&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/i-refuse-to-use-this-technology-even-if-it-would-make-me-money/"/>
-    <summary>When AI systems produce hate speech, technologists dismiss it as mere 'bugs' - what would it actually take for us to refuse profitable technology on **moral grounds**?</summary>
+    <summary>When AI systems produce hate speech, technologists dismiss it as mere 'bugs' - what would it actually take for us to refuse profitable technology on moral grounds?</summary>
     <published>2025-08-14T09:00:00+01:00</published>
   </entry>
   <entry>
@@ -235,7 +235,7 @@
 &lt;h2 id="discussion-on-linkedin"&gt;Discussion on LinkedIn&lt;/h2&gt;
 &lt;p&gt;see &lt;a href="https://www.linkedin.com/posts/gregdetre_three-fascinating-psychological-illusions-activity-7358805359253225473-318L/?utm_source=share&amp;amp;utm_medium=member_desktop&amp;amp;rcm=ACoAAAF1wDIBUoRgjztIGLcmp5W_rk7loyfkMx0"&gt;LinkedIn discussion &amp;amp; responses&lt;/a&gt;&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/psychological-illusions-in-ai-assisted-programming/"/>
-    <summary>We judge AI's coding mistakes as **permanent character flaws** whilst excusing our own as situational—and find a precarious flow. What can psychology experiments tell us about how it _feels_ to program with AI assistance?</summary>
+    <summary>We judge AI's coding mistakes as permanent character flaws whilst excusing our own as situational—and find a precarious flow. What can psychology experiments tell us about how it feels to program with AI assistance?</summary>
     <published>2025-08-11T21:02:00+01:00</published>
   </entry>
   <entry>
@@ -275,7 +275,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;</content>
     <link href="https://www.gregdetre.com/blog/ai-education/how-can-we-measure-the-effectiveness-of-an-ai-tutor/"/>
-    <summary>Perhaps our future grades will depend not on *our* exam performance, but on how well our **digital avatars** handle a battery of simulated tests.</summary>
+    <summary>Perhaps our future grades will depend not on our exam performance, but on how well our digital avatars handle a battery of simulated tests.</summary>
     <published>2025-08-10T09:00:00+01:00</published>
   </entry>
   <entry>
@@ -306,7 +306,7 @@
 &lt;p&gt;With such a model of the learner’s behaviour, we could run &lt;a href="https://medium.com/@_michelangelo_/monte-carlo-tree-search-mcts-algorithm-for-dummies-74b2bae53bfa"&gt;Monte-Carlo Tree Search&lt;/a&gt; or similar to simulate the effect of different teacher interventions, and pick the one that we believe will best help improve the learner’s eventual performance. In this way, we can consider relevance as exactly the content that &lt;em&gt;this&lt;/em&gt; learner needs right now, in order to pass their particular exam, or indeed to unstick their current confusion. A rich model of the learner could help with choosing or generating particular problems that will help them see how to apply a new concept, develop the skill they’re missing, or correct a misconception. It could involve judicious examples, or analogies, or counter-examples.&lt;/p&gt;
 &lt;p&gt;So, future AI one-to-one tutoring might involve both custom teacher &lt;em&gt;and&lt;/em&gt; custom learner models.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/ai-education/what-new-developments-will-we-need-for-personalised-relevant-one-to-one-ai-tutoring/"/>
-    <summary>Future AI tutoring may require more than prompt engineering—perhaps **custom teacher models** that learn alongside students, plus **explicit student models** to predict and optimize learning outcomes.</summary>
+    <summary>Future AI tutoring may require more than prompt engineering—perhaps custom teacher models that learn alongside students, plus explicit student models to predict and optimize learning outcomes.</summary>
     <published>2025-08-09T09:00:00+01:00</published>
   </entry>
   <entry>
@@ -348,7 +348,7 @@
 &lt;p&gt;Could we use something like &lt;a href="https://en.wikipedia.org/wiki/Clean_Language"&gt;clean language&lt;/a&gt; to gather people's metaphors for their depression, characterise the kinds of metaphors used, and then attempt a systematisation and diagnosis of depression by metaphor?&lt;/p&gt;
 &lt;p&gt;Or better still, try and map the system of metaphors to the patterns we see from our more traditional evidence-gathering, with brain imaging, response to medication, in symptoms, etc? &lt;em&gt;"Ah, heavy-veil, with family history, but no mania - try Sertraline until your sleep symptoms improve."&lt;/em&gt; Oh, you're getting &lt;em&gt;"Black-dog with occasional mania and increased schmorbito-florbital activity - stop ruminating, and eat fewer hamburgers."&lt;/em&gt;.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/metaphors-for-depression-clean-language-and-the-dsm/"/>
-    <summary>Could we diagnose depression by the metaphors people use to describe it? *Black veil*, *gravity*, *suffocation* - each might reveal different underlying patterns requiring different treatments.</summary>
+    <summary>Could we diagnose depression by the metaphors people use to describe it? Black veil, gravity, suffocation - each might reveal different underlying patterns requiring different treatments.</summary>
     <published>2025-08-07T09:40:00+01:00</published>
   </entry>
   <entry>
@@ -458,7 +458,7 @@
 &lt;p&gt;Wisdom is about zooming out, but still staying at the level of the human. Because what matters most in a human life is hard to see in atoms or galaxies.&lt;/p&gt;
 &lt;p&gt;Wisdom is about treating this life as precious - but also being ready to die without rancour at any moment.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/what-is-wisdom/"/>
-    <summary>Wisdom is often about **truths whose opposite are truths** - balancing seemingly contradictory principles like self-love and self-honesty, accountability and forgiveness.</summary>
+    <summary>Wisdom is often about truths whose opposite are truths - balancing seemingly contradictory principles like self-love and self-honesty, accountability and forgiveness.</summary>
     <published>2024-10-16T20:48:00+01:00</published>
   </entry>
   <entry>
@@ -503,7 +503,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;</content>
     <link href="https://www.gregdetre.com/blog/advice-to-a-younger-self/"/>
-    <summary>**Honestly doing the exercise is far more interesting than reading other people's answers.** What would you tell your younger self about procrastination, balance, and learning?</summary>
+    <summary>Honestly doing the exercise is far more interesting than reading other people's answers. What would you tell your younger self about procrastination, balance, and learning?</summary>
     <published>2024-10-06T17:00:00+01:00</published>
   </entry>
   <entry>
@@ -527,7 +527,7 @@
 &lt;p&gt;So, our intelligence is more general than the best AIs in 2024, by a good distance. But 'general intelligence' is a continuum rather than binary, and our intelligence is only somewhat general.&lt;/p&gt;
 &lt;p&gt;In practice, the only clean definition in AI is for superintelligence - "better than the best of us at everything". And I think that's probably still a way off.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/the-real-reason-we-cant-define-artificial-general-intelligence/"/>
-    <summary>Could it be that **any clean, broad definition of general intelligence would exclude *us***? Our intelligence is only somewhat general, existing on a continuum rather than being binary.</summary>
+    <summary>Could it be that any clean, broad definition of general intelligence would exclude us? Our intelligence is only somewhat general, existing on a continuum rather than being binary.</summary>
     <published>2024-10-01T08:00:00+01:00</published>
   </entry>
   <entry>
@@ -545,7 +545,7 @@
 &lt;p&gt;So what did I conclude from this? Microsoft's fighting on too many fronts. They're trying to integrate AI into their entire product portfolio at the same time, while building a new data centre every three days, and who knows what else behind the scenes. They’ve never had great taste for interfaces. Microsoft products often become a churning quicksand, accreting new features and occluding key functionality with each new version. The frenetic pace of AI progress has only exacerbated that.&lt;/p&gt;
 &lt;p&gt;And yet I have kept my newly-acquired Microsoft stock, because they will get it right &lt;em&gt;enough&lt;/em&gt;. Companies will prefer to painstakingly build a Microsoft-based solution that no one can get fired for. The alternative would be to deal with the integration and information security hassles of working with third-party products. Microsoft makes $100b/year from Office and Azure, and AI services will double that for them in the next few years.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/buy-microsoft-stock-as-they-add-ai-to-every-one-of-their-products/"/>
-    <summary>Microsoft makes AI integration *just about possible* across their product suite—frustratingly clunky today, but enterprise customers will choose familiar pain over third-party complexity.</summary>
+    <summary>Microsoft makes AI integration just about possible across their product suite—frustratingly clunky today, but enterprise customers will choose familiar pain over third-party complexity.</summary>
     <published>2024-09-01T08:00:00+01:00</published>
   </entry>
   <entry>
@@ -590,7 +590,7 @@
 &lt;p&gt;This may be the situation we find ourselves in with AI assistants.&lt;/p&gt;
 &lt;p&gt;This whole post grew out of a throwaway comment from &lt;a href="https://corecursive.com/029-learn-to-think-andy-hunt/"&gt;Andy Hunt on the CoRecursive podcast&lt;/a&gt;. He laughingly said that &lt;em&gt;this is the slowest the rate of change will ever be, with reference to new JavaScript frameworks&lt;/em&gt;. While it is certainly true that this is the youngest you will ever be, maybe maybe in a world filled with AI assistants, there will be reduced pressure and incentive to seek new and better abstractions. So maybe today is, in fact, the &lt;em&gt;fastest&lt;/em&gt; the rate of change will ever be for software frameworks.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/abstractions-are-distractions-to-an-ai-assisted-programmer/"/>
-    <summary>Might AI assistants, who can type faster and memorise vast codebases, actually perform better with *less* abstract programming languages and frameworks?</summary>
+    <summary>Might AI assistants, who can type faster and memorise vast codebases, actually perform better with less abstract programming languages and frameworks?</summary>
     <published>2024-08-10T00:00:00+01:00</published>
   </entry>
   <entry>
@@ -714,7 +714,7 @@
 &lt;hr /&gt;
 &lt;p&gt;In &lt;a href="https://blog.strategicedge.co.uk/2017/02/small-wins-23.html"&gt;grateful homage to Nicholas Bate&lt;/a&gt;.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/small-wins/"/>
-    <summary>Ten simple actions that can brighten your day, from learning song lyrics to waterproofing your favorite shoes. Small changes that create **disproportionate satisfaction** in daily life.</summary>
+    <summary>Ten simple actions that can brighten your day, from learning song lyrics to waterproofing your favorite shoes. Small changes that create disproportionate satisfaction in daily life.</summary>
     <published>2018-11-18T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -746,7 +746,7 @@
 &lt;p&gt;So, I persevere, inch by inch, and treasure the moments of flow when they come.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;(first published on &lt;a href="https://gregdetre.medium.com/getting-soft-or-just-soft-skills-fd73146fe477#.pbmzfexl9"&gt;Medium&lt;/a&gt;)&lt;/em&gt;&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/soft-and-hard-skills/"/>
-    <summary>After years focused on management over coding, wrestling with TensorFlow raises a familiar question: **was this always this hard, or have I gone soft?**</summary>
+    <summary>After years focused on management over coding, wrestling with TensorFlow raises a familiar question: was this always this hard, or have I gone soft?</summary>
     <published>2016-03-13T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -799,7 +799,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;</content>
     <link href="https://www.gregdetre.com/blog/hackathon-profbot-technical/"/>
-    <summary>Building a **stateful** Slack chatbot in two days taught us that representing conversational logic as *data rather than code* opens exciting possibilities—despite our demo day disaster.</summary>
+    <summary>Building a stateful Slack chatbot in two days taught us that representing conversational logic as data rather than code opens exciting possibilities—despite our demo day disaster.</summary>
     <published>2016-02-16T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -831,7 +831,7 @@
 &lt;/ol&gt;
 &lt;p&gt;I want something like the above to be true, because I want there to be a strategic reason for Google to invest in TensorFlow, and I want it to get easier and easier to develop interesting and complex deep learning apps.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/why-has-google-open-sourced-tensorflow/"/>
-    <summary>Google's open sourcing of TensorFlow isn't altruism—it's strategy. The real goal may be **"pay by the parameter"** cloud computing that disrupts AWS.</summary>
+    <summary>Google's open sourcing of TensorFlow isn't altruism—it's strategy. The real goal may be "pay by the parameter" cloud computing that disrupts AWS.</summary>
     <published>2016-01-22T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -858,7 +858,7 @@
 &lt;p&gt;I have a hunch that his book is aimed at Technicians, whose urge is to focus on that. I'd imagine his point will be that you need a little of all of them...? It's going to be hard. I wonder if I can outsource some of them, or carve out time for each to some degree. I wonder what ratios he will advocate.&lt;/p&gt;
 &lt;p&gt;UPDATE on 2024-Sept-28 - I first wrote this for myself many years ago. It still feels largely true for me - though I hadn't considered that there is enormous satisfaction to be found as a Manager in helping others to develop.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/entrepreneur-vs-manager-vs-technician/"/>
-    <summary>Gerber identifies three business personalities: the **Entrepreneur** who dreams, the **Manager** who orders, and the **Technician** who crafts. Which one dominates your work life?</summary>
+    <summary>Gerber identifies three business personalities: the Entrepreneur who dreams, the Manager who orders, and the Technician who crafts. Which one dominates your work life?</summary>
     <published>2015-12-29T23:04:00+00:00</published>
   </entry>
   <entry>
@@ -942,7 +942,7 @@
 &lt;p&gt;P.P.S. One final note. I can't juggle two balls, let alone six. So take that into account, seasoned with a pinch of salt, in reading this.&lt;/p&gt;
 &lt;p&gt;P.P.P.S. Of course, there is nothing that's original here. It's a death-metal-mashup of &lt;a href="http://www.43folders.com/2006/03/13/inbox-zero"&gt;Inbox Zero&lt;/a&gt; and &lt;a href="http://gettingthingsdone.com/"&gt;GTD&lt;/a&gt;. It's not always feasible to work like this. If you don't procrastinate, you probably don't need it. Etc.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/todo-zero/"/>
-    <summary>What if you finished each day with **nothing** left on your todo list? Like a juggler with six balls but only two in hand, focus on just one or two tasks at a time.</summary>
+    <summary>What if you finished each day with nothing left on your todo list? Like a juggler with six balls but only two in hand, focus on just one or two tasks at a time.</summary>
     <published>2015-12-02T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -952,7 +952,7 @@
     <content type="html">&lt;p&gt;&lt;a href="/wp-content/uploads/2015/10/presentation-barcamp-tampa-python-151017.pdf"&gt;Unit testing in Python  - better code faster&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;a href="/wp-content/uploads/2015/10/presentation-barcamp-tampa-replatforming-1510172.pdf"&gt;The best way to kill and bury your crusty old PHP system&lt;/a&gt; - replatforming a legacy system without your users noticing.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/barcamp-tampa-2015/"/>
-    <summary>Two presentations from BarCamp Tampa 2015: mastering Python unit testing for better code, and **killing your crusty old PHP system** through seamless replatforming.</summary>
+    <summary>Two presentations from BarCamp Tampa 2015: mastering Python unit testing for better code, and killing your crusty old PHP system through seamless replatforming.</summary>
     <published>2015-10-17T00:00:00+01:00</published>
   </entry>
   <entry>
@@ -967,7 +967,7 @@
 &lt;p&gt;The moment of entry is exhilarating. The return to the sky and ground is welcome. The familiar has become surprising for a moment. The rest of the day is a little more reflective, a little more conscious.&lt;/p&gt;
 &lt;p&gt;Diving is mindful.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/mindfulness-in-scuba-diving/"/>
-    <summary>Beneath the surface, diving transforms into a meditation where **breath controls buoyancy** and the alien underwater world demands complete presence in the moment.</summary>
+    <summary>Beneath the surface, diving transforms into a meditation where breath controls buoyancy and the alien underwater world demands complete presence in the moment.</summary>
     <published>2015-10-01T00:00:00+01:00</published>
   </entry>
   <entry>
@@ -979,7 +979,7 @@
 &lt;p&gt;It felt a little like mental physiotherapy - the unfurling of a cramped limb that had been injured. Atrophied still, but unpinioned, a growing sense of pins and needles, a shaky freedom... finally a stumble. But for a moment, just a moment, I felt free, like the sun had come out, like the wind was blowing through the trees.&lt;/p&gt;
 &lt;p&gt;But the more things I decided to think were worthy of being anticipated positively, the more other things seemed to be too. I could smell a faint tang of joy in the air and it will sustain me for a good while longer.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/listing-things-to-look-forward-to/"/>
-    <summary>Making a list of things to anticipate felt like *mental physiotherapy* - unfurling a cramped limb that had been injured, atrophied but finally free.</summary>
+    <summary>Making a list of things to anticipate felt like mental physiotherapy - unfurling a cramped limb that had been injured, atrophied but finally free.</summary>
     <published>2015-09-30T00:00:00+01:00</published>
   </entry>
   <entry>
@@ -1060,7 +1060,7 @@
 &lt;p&gt;If you can't classify someone staring at a blank screen vs a screen with something on it, it's probably something like this, since visual input is pretty much the strongest and most wide-spread signal in the brain - your whole posterior cortex lights up in response to high-salience images (like faces and places).&lt;/p&gt;
 &lt;p&gt;In the time I spent writing this, &lt;a href="https://x.com/AbeGong/status/431201791976288256"&gt;Abe had already figured out what I meant :)&lt;/a&gt;.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/sanity-checks-as-data-sidekicks/"/>
-    <summary>When complex data analysis fails, test something **dead simple** first—like distinguishing a blank screen from visual stimuli in brain data.</summary>
+    <summary>When complex data analysis fails, test something dead simple first—like distinguishing a blank screen from visual stimuli in brain data.</summary>
     <published>2014-02-05T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1077,7 +1077,7 @@
 &lt;p&gt;For instance, I have tagged this blog post with '&lt;a href="/tag/tagging/"&gt;Tagging&lt;/a&gt;' and '&lt;a href="/software/freex/"&gt;Emacs Freex&lt;/a&gt;'. In turn '&lt;a href="/software/freex/"&gt;Emacs Freex&lt;/a&gt;' is tagged with '&lt;a href="/software/"&gt;Software&lt;/a&gt;'. So I can find this blog post later in various ways, including by intersecting '&lt;a href="/tag/tagging/"&gt;Tagging&lt;/a&gt;' and '&lt;a href="/software/"&gt;Software&lt;/a&gt;'.  &lt;/p&gt;
 &lt;p&gt;This gives you the best of both worlds: things belong to multiple categories, along with a hierarchy of categories.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/two-level-tagging/"/>
-    <summary>What if you could combine the flexibility of tags with the organization of folders? **Two-level tagging** lets items belong to multiple categories *and* creates hierarchies between those categories.</summary>
+    <summary>What if you could combine the flexibility of tags with the organization of folders? Two-level tagging lets items belong to multiple categories and creates hierarchies between those categories.</summary>
     <published>2013-10-29T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1096,7 +1096,7 @@
 &lt;p&gt;I could add more things: deleting posts, or a proper workflow for moving from draft to published. Maybe later.&lt;/p&gt;
 &lt;p&gt;I wrote this post, then hit M-x wordpress-publish-this-file.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/blogging-with-wordpress-and-emacs/"/>
-    <summary>A simple workflow combining Emacs, Python, and WordPress lets you write posts in your favorite editor and publish with a single command: `M-x wordpress-publish-this-file`.</summary>
+    <summary>A simple workflow combining Emacs, Python, and WordPress lets you write posts in your favorite editor and publish with a single command: M-x wordpress-publish-this-file.</summary>
     <published>2013-09-27T00:00:00+01:00</published>
   </entry>
   <entry>
@@ -1113,7 +1113,7 @@
     <updated>2011-04-03T00:00:00+01:00</updated>
     <content type="html">&lt;p&gt;I got distracted by the &lt;a href="http://www.nytimes.com/interactive/2011/04/03/opinion/20110403_schott.html"&gt;NY Times' Pluviocabulary list&lt;/a&gt;, and found myself &lt;a href="http://www.memrise.com/cave/?iset=pluviocabulary-new-york-times-schott"&gt;playing with my new words&lt;/a&gt; - just thought I'd share. I particularly enjoyed being reminded of &lt;a href="http://www.memrise.com/item/40834/petrichor-the-smell-accompanying-the-first-rain-af/?set=pluviocabulary-new-york-times-schott"&gt;petrichor&lt;/a&gt;, and learning &lt;a href="http://www.memrise.com/mem/91054/oh-no-i-got-caught-in-a-flaught/"&gt;flaught&lt;/a&gt; and &lt;a href="http://www.memrise.com/item/40852/tirl-the-sound-of-rain-on-a-roof/?set=pluviocabulary-new-york-times-schott"&gt;tirl&lt;/a&gt;.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/pluviocabulary-rain-words-memrise-style/"/>
-    <summary>From *petrichor* (the smell of first rain) to *tirl* (rain's sound on rooftops), exploring the rich vocabulary of precipitation reveals language as nuanced as weather itself.</summary>
+    <summary>From petrichor (the smell of first rain) to tirl (rain's sound on rooftops), exploring the rich vocabulary of precipitation reveals language as nuanced as weather itself.</summary>
     <published>2011-04-03T00:00:00+01:00</published>
   </entry>
   <entry>
@@ -1162,7 +1162,7 @@
 &lt;/li&gt;
 &lt;/ul&gt;</content>
     <link href="https://www.gregdetre.com/blog/the-iphone-apps-my-cold-dead-hands-would-cling-most-rigidly-to/"/>
-    <summary>From **Instapaper** for reading queues to **Snaptell's** book-scanning wizardry, these essential iPhone apps prove indispensable for modern digital life.</summary>
+    <summary>From Instapaper for reading queues to Snaptell's book-scanning wizardry, these essential iPhone apps prove indispensable for modern digital life.</summary>
     <published>2011-01-10T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1184,7 +1184,7 @@
 &lt;p&gt;http://www.joelonsoftware.com/articles/GuerrillaInterviewing3.html  &lt;/p&gt;
 &lt;p&gt;http://www.joelonsoftware.com/navLinks/fog0000000262.html&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/startup-thinking-the-people-who-have-most-influenced-my-thinking-on-startups/"/>
-    <summary>From **Steve Blank's** lean methodology to **Paul Graham's** 'release early, iterate often' philosophy—exploring the foundational thinkers who shaped modern startup wisdom.</summary>
+    <summary>From Steve Blank's lean methodology to Paul Graham's 'release early, iterate often' philosophy—exploring the foundational thinkers who shaped modern startup wisdom.</summary>
     <published>2011-01-09T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1228,7 +1228,7 @@
 &lt;p&gt;[1] We compared UserVoice and GetSatisfaction pretty closely, and they both hike the prices if you want to be able to transfer login status across. In fact, GetSatisfaction didn't (at least at the time) allow anonymous suggestions, which felt like a huge barrier to entry to new submissions - this was what convinced me to try UserVoice in the first place.&lt;/p&gt;
 &lt;p&gt;[2] Hmm - perhaps this &lt;a href="http://dustincurtis.com/you_should_follow_me_on_twitter.htm"&gt;should be a command&lt;/a&gt;, e.g. 'Tell us what we can do to improve things'?&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/get-your-users-to-tell-you-what-they-really-want/"/>
-    <summary>A simple feedback box at the end of learning sessions generated **5 times more user suggestions** than a prominent red UserVoice button that users had learned to ignore.</summary>
+    <summary>A simple feedback box at the end of learning sessions generated 5 times more user suggestions than a prominent red UserVoice button that users had learned to ignore.</summary>
     <published>2010-12-21T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1248,7 +1248,7 @@
 &lt;p&gt;Buy. Them.&lt;/p&gt;
 &lt;p&gt;P.S. I'd be happy to put you in touch with Torsten or Atul if you have any direct feedback you'd like to give them.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/storyville-and-jenga-iphone-apps/"/>
-    <summary>Two friends have released iPhone apps just in time for Christmas: a **fiendishly realistic** Jenga with beautiful physics, and Storyville delivering weekly stories to your pocket.</summary>
+    <summary>Two friends have released iPhone apps just in time for Christmas: a fiendishly realistic Jenga with beautiful physics, and Storyville delivering weekly stories to your pocket.</summary>
     <published>2010-12-20T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1275,7 +1275,7 @@
 &lt;p&gt;- Down the line, if you decide that you want to build something more complicated and interactive, you can always hire a programmer and switch from Google/Weebly to your own hosting set up.  &lt;/p&gt;
 &lt;p&gt;- If you have someone to help who enjoys techie stuff or has set up their own site before, then setting things up with GoDaddy and your own hosting will probably go smoothly. But otherwise, a company like Google or Weebly that'll do 90% of the work for you, so you can focus on building a great site :)&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/setting-up-your-own-domain-name-and-website/"/>
-    <summary>Setting up your own domain and website doesn't have to be complicated—there are three main approaches, from DIY hosting to **Google Apps** to all-in-one platforms like **Weebly**.</summary>
+    <summary>Setting up your own domain and website doesn't have to be complicated—there are three main approaches, from DIY hosting to Google Apps to all-in-one platforms like Weebly.</summary>
     <published>2010-12-18T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1287,7 +1287,7 @@
 &lt;p&gt;Writing's like peeing - once you break the seal, the words just spill forth all evening.  &lt;/p&gt;
 &lt;p&gt;I was able to decant a dozen half-thoughts that I queued up like toy soldiers, to be birthed one by one over the following week. It's now rather fun to receive a blog post from my previous self every day.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/breaking-the-seal/"/>
-    <summary>After years of procrastination, a simple context shift finally unlocked the floodgates: *"Writing's like peeing - once you break the seal, the words just spill forth all evening."*</summary>
+    <summary>After years of procrastination, a simple context shift finally unlocked the floodgates: "Writing's like peeing - once you break the seal, the words just spill forth all evening."</summary>
     <published>2010-11-05T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1306,7 +1306,7 @@
 &lt;p&gt;:)&lt;/p&gt;
 &lt;p&gt;Keep me posted.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/a-letter-to-a-prospective-grad-student/"/>
-    <summary>A PhD can be wonderful when you're excited about it, but **don't expect the idiosyncrasies of my experience to apply closely to anyone else**.</summary>
+    <summary>A PhD can be wonderful when you're excited about it, but don't expect the idiosyncrasies of my experience to apply closely to anyone else.</summary>
     <published>2010-11-04T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1339,7 +1339,7 @@
 &lt;/ul&gt;
 &lt;p&gt;But really, I'd been comma-hunting, and it seemed hard to fit that into a the kind of response usually expected from 'what did you do today?'.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/when-i-am-famous-i-will-decline-interviews/"/>
-    <summary>Famous actors' glossy interviews fill the author with *existential dread*—conversations stripped of context, distilled by strangers into caricature.</summary>
+    <summary>Famous actors' glossy interviews fill the author with existential dread—conversations stripped of context, distilled by strangers into caricature.</summary>
     <published>2010-11-04T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1354,7 +1354,7 @@
 &lt;p&gt;I believe I can summon forth the serenity.  &lt;/p&gt;
 &lt;p&gt;But where does the wisdom come from?&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/but-where-does-the-wisdom-come-from/"/>
-    <summary>With courage and serenity within reach, the most elusive element of the Serenity Prayer remains: **where does the wisdom come from?**</summary>
+    <summary>With courage and serenity within reach, the most elusive element of the Serenity Prayer remains: where does the wisdom come from?</summary>
     <published>2010-11-03T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1369,7 +1369,7 @@
 &lt;p&gt;https://twitter.com/gregdetre/status/431452870961946624&lt;/p&gt;
 &lt;p&gt;P.S. For best results, wear a hat and &lt;a href="http://www.youtube.com/watch?v=EOrG1r3S6ZA"&gt;learn to talk like Tom Waits&lt;/a&gt;.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/the-muses-are-deaf-so-speak-up/"/>
-    <summary>Want to unlock better thinking while walking? **Talk out loud**—loudly, proudly, with gestures—because the muses are deaf and your inner monologue isn't entertaining enough.</summary>
+    <summary>Want to unlock better thinking while walking? Talk out loud—loudly, proudly, with gestures—because the muses are deaf and your inner monologue isn't entertaining enough.</summary>
     <published>2010-11-01T00:00:00+00:00</published>
   </entry>
   <entry>
@@ -1386,7 +1386,7 @@
 &lt;/blockquote&gt;
 &lt;p&gt;Convincing someone to build a school organized on mnemonic principles is going to be tricky. But in the meantime, perhaps schools' online presence might take the form of a spatial wiki. Students could make changes ranging from decor to naming to overall organization, shaping their online school to their memories and vice versa. We love to deeply inhabit our environment by shaping it - what could be better than exercising our rich faculty for spatial navigation imaginatively?&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/a-wiki-for-spaces-a-town-anyone-can-edit-school-architecture-founded-on-mnemonic-principles/"/>
-    <summary>What if the collaborative editing power of Wikipedia could be applied to *spaces* instead of text—from virtual towns to schools designed as living timelines?</summary>
+    <summary>What if the collaborative editing power of Wikipedia could be applied to spaces instead of text—from virtual towns to schools designed as living timelines?</summary>
     <published>2010-10-31T00:00:00+01:00</published>
   </entry>
   <entry>

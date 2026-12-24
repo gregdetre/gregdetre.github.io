@@ -36,6 +36,8 @@ body {
     color: #f0f0f0;
     /* Slightly warmer white */
     text-align: justify;
+    /* Break long URLs and words rather than let the page scroll sideways on phones */
+    overflow-wrap: break-word;
     background-color: var(--almost-black-background);
     /* background-color: red; */
     margin: 0;
@@ -638,6 +640,8 @@ img {
     display: inline-block;
     vertical-align: text-bottom;
     margin-right: 6px;
+    /* If the icon doesn't load, its description would become a tall column of single letters */
+    overflow-wrap: normal;
 }
 
 .external-badge {
