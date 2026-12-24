@@ -8,53 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:07:59 +0200</lastBuildDate>
-    <item>
-      <title>Master Turkers</title>
-      <link>https://www.gregdetre.com/blog/master-turkers/</link>
-      <description>What if Amazon's Mechanical Turk could identify **Master Turkers** capable of higher-skilled work like research, programming, or creative tasks—transforming micro-work into meaningful portfolio building?</description>
-      <content:encoded><![CDATA[<p>Amazon's Mechanical Turk is an amazing service where one can create a simple task that can be micro-out-sourced to many people over the web, each of whom performs a small parcel of it. For instance, if you wanted 1000 people to highlight faces in photographs, think of synonyms for words, or provide from-the-hip feedback on your website, Mechanical Turk is ideal.  </p>
-<p>For reasons that are unclear to me, people seem to be willing to work for far below a minimum wage performing pretty dull tasks. As an experimental psychologist, I'm torn between feelings of data lust at the number of participants I could thus thriftily recruit, and concern about the quality of their data. What kind of person is willing to engage in dull tasks that must feel meaningless from a worm's eye view? Where's the incentive to do a good job?  </p>
-<p>It seems to me that there might be a market for tasks that require more effort, skill or thought, for which one would like to be able to cherry pick the participants. For this to work, you'd need a rich reputation scheme to Mechanical Turk, to pick out the Master Turks.  </p>
-<p>I'm picturing myself in holidays as an undergraduate. If someone was willing to pay more £10/hour (roughly what I was earning as a medical secretary), I (or my more talented peers) would have happily:  </p>
-<ul>
-<li>
-<p>researched historical facts for a novel</p>
-</li>
-<li>
-<p>proofread a doctoral thesis</p>
-</li>
-<li>
-<p>helped with market research for a business plan</p>
-</li>
-<li>
-<p>written a catchy jingle</p>
-</li>
-<li>
-<p>filmed a youtube video using your product</p>
-</li>
-<li>
-<p>written a program to generate verbal reasoning or arithmetic questions for an exam</p>
-</li>
-<li>
-<p>provided summaries of white papers</p>
-</li>
-</ul>
-<p>You could imagine non-fixed-rate payment schemes, e.g.  </p>
-<ul>
-<li>
-<p>a competition where the best submissions divide the spoils</p>
-</li>
-<li>
-<p>an auction, so that more enjoyable tasks would be bid lower</p>
-</li>
-</ul>
-<p>And, deliciously, you could create a meta peer-review system where other Master Turkers' task is to rate the submissions you've received.  </p>
-<p>Stack Overflow is going to transform the programming job market by making answering people's questions satisfying, and then providing a metric of someone's expertise that will help them land a job.  </p>
-<p>There have been many precedents of this kind of idea, but it seems strange that none of them have taken off. This feels like a way to demonstrate one's abilities on potentially interesting tasks that would provide a portfolio of work to supplement a job application.</p>]]></content:encoded>
-      <guid isPermaLink="false">https://www.gregdetre.com/blog/master-turkers/</guid>
-      <pubDate>Sat, 30 Oct 2010 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 13:32:52 +0000</lastBuildDate>
     <item>
       <title>How can your iPhone make you even more entertaining and interesting than you already are?</title>
       <link>https://www.gregdetre.com/blog/how-can-your-iphone-make-you-even-more-entertaining-and-interesting-than-you-already-are/</link>
@@ -73,7 +27,7 @@
 <p>- Is it possible to use the phone (rather than the 3G connection) to upload the audio data? That would drain the battery much less.  </p>
 <p>- I made up the name Inforager.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/how-can-your-iphone-make-you-even-more-entertaining-and-interesting-than-you-already-are/</guid>
-      <pubDate>Sun, 31 Oct 2010 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 31 Oct 2010 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>A wiki for spaces. A town anyone can edit. School architecture founded on mnemonic principles</title>
@@ -89,7 +43,7 @@
 </blockquote>
 <p>Convincing someone to build a school organized on mnemonic principles is going to be tricky. But in the meantime, perhaps schools' online presence might take the form of a spatial wiki. Students could make changes ranging from decor to naming to overall organization, shaping their online school to their memories and vice versa. We love to deeply inhabit our environment by shaping it - what could be better than exercising our rich faculty for spatial navigation imaginatively?</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/a-wiki-for-spaces-a-town-anyone-can-edit-school-architecture-founded-on-mnemonic-principles/</guid>
-      <pubDate>Sun, 31 Oct 2010 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 31 Oct 2010 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>The muses are deaf, so speak up</title>
@@ -342,7 +296,7 @@
       <description>From *petrichor* (the smell of first rain) to *tirl* (rain's sound on rooftops), exploring the rich vocabulary of precipitation reveals language as nuanced as weather itself.</description>
       <content:encoded><![CDATA[<p>I got distracted by the <a href="http://www.nytimes.com/interactive/2011/04/03/opinion/20110403_schott.html">NY Times' Pluviocabulary list</a>, and found myself <a href="http://www.memrise.com/cave/?iset=pluviocabulary-new-york-times-schott">playing with my new words</a> - just thought I'd share. I particularly enjoyed being reminded of <a href="http://www.memrise.com/item/40834/petrichor-the-smell-accompanying-the-first-rain-af/?set=pluviocabulary-new-york-times-schott">petrichor</a>, and learning <a href="http://www.memrise.com/mem/91054/oh-no-i-got-caught-in-a-flaught/">flaught</a> and <a href="http://www.memrise.com/item/40852/tirl-the-sound-of-rain-on-a-roof/?set=pluviocabulary-new-york-times-schott">tirl</a>.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/pluviocabulary-rain-words-memrise-style/</guid>
-      <pubDate>Sun, 03 Apr 2011 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 03 Apr 2011 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Final dissertation</title>
@@ -367,7 +321,7 @@
 <p>I could add more things: deleting posts, or a proper workflow for moving from draft to published. Maybe later.</p>
 <p>I wrote this post, then hit M-x wordpress-publish-this-file.</p></body></html>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/blogging-with-wordpress-and-emacs/</guid>
-      <pubDate>Fri, 27 Sep 2013 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 27 Sep 2013 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Two-level tagging</title>
@@ -462,7 +416,7 @@
 </li>
 </ul>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/oh-that-should-be-easy-maybe-a-few-minutes/</guid>
-      <pubDate>Mon, 07 Sep 2015 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 07 Sep 2015 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Listing things to look forward to</title>
@@ -473,7 +427,7 @@
 <p>It felt a little like mental physiotherapy - the unfurling of a cramped limb that had been injured. Atrophied still, but unpinioned, a growing sense of pins and needles, a shaky freedom... finally a stumble. But for a moment, just a moment, I felt free, like the sun had come out, like the wind was blowing through the trees.</p>
 <p>But the more things I decided to think were worthy of being anticipated positively, the more other things seemed to be too. I could smell a faint tang of joy in the air and it will sustain me for a good while longer.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/listing-things-to-look-forward-to/</guid>
-      <pubDate>Wed, 30 Sep 2015 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 30 Sep 2015 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Mindfulness in scuba diving</title>
@@ -487,7 +441,7 @@
 <p>The moment of entry is exhilarating. The return to the sky and ground is welcome. The familiar has become surprising for a moment. The rest of the day is a little more reflective, a little more conscious.</p>
 <p>Diving is mindful.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/mindfulness-in-scuba-diving/</guid>
-      <pubDate>Thu, 01 Oct 2015 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 01 Oct 2015 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Presentations at BarCamp Tampa 2015</title>
@@ -496,7 +450,7 @@
       <content:encoded><![CDATA[<html><body><p><a href="/wp-content/uploads/2015/10/presentation-barcamp-tampa-python-151017.pdf">Unit testing in Python  - better code faster</a>.</p>
 <p><a href="/wp-content/uploads/2015/10/presentation-barcamp-tampa-replatforming-1510172.pdf">The best way to kill and bury your crusty old PHP system</a> - replatforming a legacy system without your users noticing.</p></body></html>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/barcamp-tampa-2015/</guid>
-      <pubDate>Sat, 17 Oct 2015 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 17 Oct 2015 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Todo Zero</title>
@@ -605,7 +559,7 @@
 <p>I have a hunch that his book is aimed at Technicians, whose urge is to focus on that. I'd imagine his point will be that you need a little of all of them...? It's going to be hard. I wonder if I can outsource some of them, or carve out time for each to some degree. I wonder what ratios he will advocate.</p>
 <p>UPDATE on 2024-Sept-28 - I first wrote this for myself many years ago. It still feels largely true for me - though I hadn't considered that there is enormous satisfaction to be found as a Manager in helping others to develop.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/entrepreneur-vs-manager-vs-technician/</guid>
-      <pubDate>Tue, 29 Dec 2015 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2015 23:04:00 +0000</pubDate>
     </item>
     <item>
       <title>Why has Google open sourced TensorFlow?</title>
@@ -718,7 +672,7 @@
 <p>Perhaps most of all, I take the most solace in the spacing effect. In short, the spacing effect suggests that the longer you've known something, the deeper its roots in your mind. That is, the longer you've known it, the less often you have to remind yourself of it. It reassures me to think that friendships work the same way.</p>
 <p><em>(first published on <a href="https://gregdetre.medium.com/friendships-and-memory-effects-e7491b2fb48">Medium</a>)</em></p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/friendships-and-memory-effects/</guid>
-      <pubDate>Tue, 05 Apr 2016 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 05 Apr 2016 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Small wins (list)</title>
@@ -800,7 +754,7 @@
       <link>https://www.gregdetre.com/blog/unbound-2019/</link>
       <description><![CDATA[<p>I'll be at <a href="https://unbound.live/London/agenda#/">Unbound London</a> for a talk at 12.05 on Thu 18th July 2019 on <a href="https://www.youtube.com/watch?v=4kcjH4v6yrQ">How to Cheat at Data Science (With Help from Centaurs and the Wizard of Oz)</a> .</p>]]></description>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/unbound-2019/</guid>
-      <pubDate>Thu, 18 Jul 2019 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 18 Jul 2019 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>LTSF 2019</title>
@@ -808,7 +762,7 @@
       <description><![CDATA[<p>Hi everyone. I’ll be at <a href="https://www.learningtechnologies.co.uk/learning-tech-summer-forum/ltsf-conference">LTSF 2019 (Learning Technologies Summer Forum)</a> in London on 11th July 2019.</p>
 <p>If you’re interested in the slides, <a href="https://www.linkedin.com/in/gregdetre/">drop me a line on LinkedIn</a>.</p>]]></description>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/ltsf-2019/</guid>
-      <pubDate>Fri, 19 Jul 2019 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 19 Jul 2019 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>How to remember names at a party</title>
@@ -837,7 +791,7 @@
 <p>You have to make a lot of effort if you want to be able to reliably bed down lots of names. You may be better off focusing your energies on being a good listener and interlocutor, or on being more accepting of your own faults, or on assembling a roster of urbane self-deprecating apologies to smooth over the occasional inevitable memory hiccup.</p>
 <p>And if you've still not won over your new friend, <a href="https://www.heights.com/blogs/health/the-science-of-smiling?srsltid=AfmBOorGR_o4_ly6ChP-ZG1kFuNYjOM3nzJCNi0p4pb_R11NwUoMcYFb">just give them a smile</a> —at the very least you will feel great.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/how-memory-works/</guid>
-      <pubDate>Wed, 23 Oct 2019 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Oct 2019 15:31:00 +0100</pubDate>
     </item>
     <item>
       <title>Abstractions are distractions to an AI-assisted programmer</title>
@@ -853,7 +807,7 @@
 <p>This may be the situation we find ourselves in with AI assistants.</p>
 <p>This whole post grew out of a throwaway comment from <a href="https://corecursive.com/029-learn-to-think-andy-hunt/">Andy Hunt on the CoRecursive podcast</a>. He laughingly said that <em>this is the slowest the rate of change will ever be, with reference to new JavaScript frameworks</em>. While it is certainly true that this is the youngest you will ever be, maybe maybe in a world filled with AI assistants, there will be reduced pressure and incentive to seek new and better abstractions. So maybe today is, in fact, the <em>fastest</em> the rate of change will ever be for software frameworks.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/abstractions-are-distractions-to-an-ai-assisted-programmer/</guid>
-      <pubDate>Sat, 10 Aug 2024 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 10 Aug 2024 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Worst scientific experiment ever?</title>
@@ -880,7 +834,7 @@
 </ol>
 <p>When I went back to Plum Village the second time, I knew that the immediate effects would be temporary. The winds of morale there had gusted me a little way up, so I wanted to grab hold where I could, before rolling back down. The quiet voice inside had been urging changes for a long time, even if it was hard to hear or act on them. For a moment, jolted into a higher, more self-aware energy state, I had extra affordances available to me. I tried to plant seeds that would take root and grow in my life - applying for jobs, signing up for voluntary activities, seeking out communities… We’ll see if it works.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/worst-experiment-ever/</guid>
-      <pubDate>Sun, 18 Aug 2024 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 18 Aug 2024 00:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Buy Microsoft stock as they add AI to every one of their products</title>
@@ -897,7 +851,7 @@
 <p>So what did I conclude from this? Microsoft's fighting on too many fronts. They're trying to integrate AI into their entire product portfolio at the same time, while building a new data centre every three days, and who knows what else behind the scenes. They’ve never had great taste for interfaces. Microsoft products often become a churning quicksand, accreting new features and occluding key functionality with each new version. The frenetic pace of AI progress has only exacerbated that.</p>
 <p>And yet I have kept my newly-acquired Microsoft stock, because they will get it right <em>enough</em>. Companies will prefer to painstakingly build a Microsoft-based solution that no one can get fired for. The alternative would be to deal with the integration and information security hassles of working with third-party products. Microsoft makes $100b/year from Office and Azure, and AI services will double that for them in the next few years.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/buy-microsoft-stock-as-they-add-ai-to-every-one-of-their-products/</guid>
-      <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 01 Sep 2024 08:00:00 +0100</pubDate>
     </item>
     <item>
       <title>The real reason we can’t define 'Artificial General Intelligence'</title>
@@ -920,7 +874,7 @@
 <p>So, our intelligence is more general than the best AIs in 2024, by a good distance. But 'general intelligence' is a continuum rather than binary, and our intelligence is only somewhat general.</p>
 <p>In practice, the only clean definition in AI is for superintelligence - "better than the best of us at everything". And I think that's probably still a way off.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/the-real-reason-we-cant-define-artificial-general-intelligence/</guid>
-      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Oct 2024 08:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Advice to a younger self</title>
@@ -964,7 +918,7 @@
 </li>
 </ul>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/advice-to-a-younger-self/</guid>
-      <pubDate>Sun, 06 Oct 2024 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 06 Oct 2024 17:00:00 +0100</pubDate>
     </item>
     <item>
       <title>What is wisdom?</title>
@@ -987,7 +941,7 @@
 <p>Wisdom is about zooming out, but still staying at the level of the human. Because what matters most in a human life is hard to see in atoms or galaxies.</p>
 <p>Wisdom is about treating this life as precious - but also being ready to die without rancour at any moment.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/what-is-wisdom/</guid>
-      <pubDate>Wed, 16 Oct 2024 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Oct 2024 20:48:00 +0100</pubDate>
     </item>
     <item>
       <title>Pronouns &amp; plosive sounds - can you change society with a single word?</title>
@@ -1058,7 +1012,7 @@
 <p>I want to live in a more equitable society, that doesn't discriminate based on gender (for starters). There's evidence that arbitrary perceptual boundaries become more separated in our minds. And there's evidence that the rules of language shape our thought subtly. <strong>So perhaps we should change our language so that we don't have to practice noticing male vs female in every sentence. The smallest, most impactful step would be to adopt a single pronoun for everyone (e.g. <em>they</em>).</strong></p>
 <p>It tickles me to think that such a small effect could have a noticeable macroscopic effect in time. This is a minor, seditious, evidence-based act of progressiveness that we can all take unilaterally, even if it feels a little awkward at times. So this is why I am attempting to use <em>they/their</em> in place of <em>he/she</em> and <em>his/her</em> wherever I can.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/pronouns-plosive-sounds-can-you-change-society-with-a-single-word/</guid>
-      <pubDate>Sat, 19 Oct 2024 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 19 Oct 2024 21:31:00 +0100</pubDate>
     </item>
     <item>
       <title>What will AI do to jobs?</title>
@@ -1071,7 +1025,7 @@
 <p>So there will be more automation, but also more demand, and the equilibrium between the two will fluctuate. But the trend will be for technological unemployment to outpace Jevons Paradox.</p>
 <p>What hope is left? The optimistic, post-scarcity vision is that we fund Universal Basic Income through taxation. But that feels like a global optimum, with many deep local pessimums in between - in other words, it's hard to see how we get there from here, without a few rapacious winners taking all.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/what-will-ai-do-to-jobs/</guid>
-      <pubDate>Wed, 23 Oct 2024 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Oct 2024 21:43:00 +0100</pubDate>
     </item>
     <item>
       <title>Metaphors for depression, clean language, and the DSM</title>
@@ -1098,7 +1052,7 @@
 <p>Could we use something like <a href="https://en.wikipedia.org/wiki/Clean_Language">clean language</a> to gather people's metaphors for their depression, characterise the kinds of metaphors used, and then attempt a systematisation and diagnosis of depression by metaphor?</p>
 <p>Or better still, try and map the system of metaphors to the patterns we see from our more traditional evidence-gathering, with brain imaging, response to medication, in symptoms, etc? <em>"Ah, heavy-veil, with family history, but no mania - try Sertraline until your sleep symptoms improve."</em> Oh, you're getting <em>"Black-dog with occasional mania and increased schmorbito-florbital activity - stop ruminating, and eat fewer hamburgers."</em>.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/metaphors-for-depression-clean-language-and-the-dsm/</guid>
-      <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 07 Aug 2025 09:40:00 +0100</pubDate>
     </item>
     <item>
       <title>We should de-stigmatise suicide, our innermost freedom and right</title>
@@ -1111,7 +1065,7 @@
 <p>A leap further, we should <em>de-stigmatise</em> suicide. This is not to say that people should be told to die any more than people should be told to change their gender - only that they should be able to, be educated and supported in deciding to, and not stigmatised if they do.</p>
 <p>The freedom to die is our innermost freedom.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/we-should-de-stigmatise-suicide-our-innermost-freedom-and-right/</guid>
-      <pubDate>Fri, 08 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 08 Aug 2025 09:00:00 +0100</pubDate>
     </item>
     <item>
       <title>What new developments will we need for personalised, relevant one-to-one AI tutoring?</title>
@@ -1141,7 +1095,7 @@
 <p>With such a model of the learner’s behaviour, we could run <a href="https://medium.com/@_michelangelo_/monte-carlo-tree-search-mcts-algorithm-for-dummies-74b2bae53bfa">Monte-Carlo Tree Search</a> or similar to simulate the effect of different teacher interventions, and pick the one that we believe will best help improve the learner’s eventual performance. In this way, we can consider relevance as exactly the content that <em>this</em> learner needs right now, in order to pass their particular exam, or indeed to unstick their current confusion. A rich model of the learner could help with choosing or generating particular problems that will help them see how to apply a new concept, develop the skill they’re missing, or correct a misconception. It could involve judicious examples, or analogies, or counter-examples.</p>
 <p>So, future AI one-to-one tutoring might involve both custom teacher <em>and</em> custom learner models.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/ai-education/what-new-developments-will-we-need-for-personalised-relevant-one-to-one-ai-tutoring/</guid>
-      <pubDate>Sat, 09 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sat, 09 Aug 2025 09:00:00 +0100</pubDate>
     </item>
     <item>
       <title>How can we measure the effectiveness of an AI tutor?</title>
@@ -1180,7 +1134,7 @@
 </li>
 </ul>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/ai-education/how-can-we-measure-the-effectiveness-of-an-ai-tutor/</guid>
-      <pubDate>Sun, 10 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 10 Aug 2025 09:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Psychological effects and cognitive illusions in AI-assisted programming</title>
@@ -1260,7 +1214,7 @@
 <h2 id="discussion-on-linkedin">Discussion on LinkedIn</h2>
 <p>see <a href="https://www.linkedin.com/posts/gregdetre_three-fascinating-psychological-illusions-activity-7358805359253225473-318L/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAAF1wDIBUoRgjztIGLcmp5W_rk7loyfkMx0">LinkedIn discussion &amp; responses</a></p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/psychological-illusions-in-ai-assisted-programming/</guid>
-      <pubDate>Mon, 11 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 11 Aug 2025 21:02:00 +0100</pubDate>
     </item>
     <item>
       <title>I refuse to use this technology, even if it would make me money</title>
@@ -1285,7 +1239,7 @@
 <p>I don’t know whether it’s helpful to create division by calling people out. On balance I think it is more important to point out that we are blurring what I believe should be a clear line in the sand, and to stand publicly on one side of it.</p>
 <p>see <a href="https://www.linkedin.com/posts/gregdetre_there-is-a-new-version-of-grok-the-elon-activity-7348708765765963777-_JOK/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAAF1wDIBUoRgjztIGLcmp5W_rk7loyfkMx0">LinkedIn post &amp; responses</a></p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/i-refuse-to-use-this-technology-even-if-it-would-make-me-money/</guid>
-      <pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 14 Aug 2025 09:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Product idea - an episode-focused podcast player</title>
@@ -1345,7 +1299,7 @@
 </li>
 </ul>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/product-idea-an-episode-focused-podcast-player/</guid>
-      <pubDate>Sun, 17 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 17 Aug 2025 09:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Human readers deserve human writers: a policy on AI and human craft</title>
@@ -1382,7 +1336,20 @@
 </ul>
 <p>This dialogue shows what Centaur teams (human + AI) look like, with complementary strengths and roles. I think Chiang's framing about 'choice' (and <em>the number</em> of choices) helps characterise and quantify <em>the kind and level of human involvement</em>.</p>]]></content:encoded>
       <guid isPermaLink="false">https://www.gregdetre.com/blog/human-readers-deserve-human-writers-a-policy-on-ai-and-human-craft/</guid>
-      <pubDate>Sun, 24 Aug 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 24 Aug 2025 23:24:35 +0100</pubDate>
+    </item>
+    <item>
+      <title>Fifty paths through the AI displacement: an interactive explorer</title>
+      <link>https://www.gregdetre.com/blog/fifty-paths-through-the-ai-displacement-an-interactive-explorer/</link>
+      <description>An interactive way to explore Ed Dowding's essay on fifty possible paths through AI-driven job displacement.</description>
+      <content:encoded><![CDATA[<p>What happens to work, and to us, as AI gets good enough to do most of it? My friend Ed Dowding's essay, <strong><a href="https://eddowding.com/fifty-paths-through-the-ai-displacement/">Fifty paths through the AI displacement</a></strong>, maps out fifty possible answers in eight themes, from the hopeful to the uncomfortable.</p>
+<p>I built an interactive explorer for it, with Claude: <strong><a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA">Fifty paths explorer</a></strong>. You can zoom around a map of the ideas and see which ones support or pull against each other, wander from one to the next, plot them on different axes, and trace how we might get to the futures you'd want.</p>
+<p><img alt="Scatter chart placing the fifty paths from grim to hopeful, and from incremental tweak to systemic overhaul" src="/blog/images/fifty_paths_explorer__compass.png" /></p>
+<p>All of the core ideas are Ed's, so start with <a href="https://eddowding.com/fifty-paths-through-the-ai-displacement/">his essay</a>. My goal with the explorer was a combination of exploring those ideas and exploring new interfaces for thinking. It's an unofficial experiment: the links between ideas, the chart positions and the research notes are Claude's interpretations, not Ed's.</p>
+<p>See also: <a href="/blog/what-will-ai-do-to-jobs/">What will AI do to jobs?</a></p>
+<p><em>(Claude drafted this short post, based on the notes in the explorer.)</em></p>]]></content:encoded>
+      <guid isPermaLink="false">https://www.gregdetre.com/blog/fifty-paths-through-the-ai-displacement-an-interactive-explorer/</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
