@@ -2,7 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://www.gregdetre.com/blog/</id>
   <title>Greg Detre</title>
-  <updated>2026-12-24T23:50:59.981600+00:00</updated>
+  <updated>2026-12-25T00:19:07.171874+00:00</updated>
+  <author>
+    <name>Greg Detre</name>
+  </author>
   <link href="https://www.gregdetre.com/blog/" rel="alternate"/>
   <link href="https://www.gregdetre.com/blog/atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -14,19 +17,13 @@
     <content type="html">&lt;p&gt;What happens to work, and to us, as AI gets good enough to do most of it? My friend Ed Dowding's essay, &lt;strong&gt;&lt;a href="https://eddowding.com/fifty-paths-through-the-ai-displacement/"&gt;Fifty paths through the AI displacement&lt;/a&gt;&lt;/strong&gt;, maps out fifty possible answers in eight themes, from the hopeful to the uncomfortable.&lt;/p&gt;
 &lt;p&gt;I built an interactive explorer for it, with Claude: &lt;strong&gt;&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA"&gt;Fifty paths explorer&lt;/a&gt;&lt;/strong&gt;. You can zoom around a map of the ideas and see which ones support or pull against each other, wander from one to the next, plot them on different axes, and trace how we might get to the futures you'd want.&lt;/p&gt;
 &lt;div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 578px; margin: 1.5em auto;"&gt;
-
-&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img src="/blog/images/fifty_paths_explorer__zoom_map.png" alt="Map of the fifty paths as numbered circles, grouped into eight coloured themes with lines linking related ideas (opens the explorer)" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #0a2218; border-radius: 6px;" /&gt;&lt;/a&gt;
-
-&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img src="/blog/images/fifty_paths_explorer__compass.png" alt="Scatter chart placing the fifty paths from grim to hopeful, and from incremental tweak to systemic overhaul (opens the explorer)" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #0a2218; border-radius: 6px;" /&gt;&lt;/a&gt;
-
-&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img src="/blog/images/fifty_paths_explorer__wander.png" alt="One path, Regenerative local economies, shown as a large card below two ideas it is in tension with (opens the explorer)" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #03140c; border-radius: 6px;" /&gt;&lt;/a&gt;
-
-&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img src="/blog/images/fifty_paths_explorer__get_there.png" alt="Summary of what pushes toward Commons-based production, what is in the way, and what it could lead to (opens the explorer)" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #0a2218; border-radius: 6px;" /&gt;&lt;/a&gt;
-
+&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img alt="Map of the fifty paths as numbered circles, grouped into eight coloured themes with lines linking related ideas (opens the explorer)" src="https://www.gregdetre.com/blog/images/fifty_paths_explorer__zoom_map.png" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #0a2218; border-radius: 6px;"/&gt;&lt;/a&gt;
+&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img alt="Scatter chart placing the fifty paths from grim to hopeful, and from incremental tweak to systemic overhaul (opens the explorer)" src="https://www.gregdetre.com/blog/images/fifty_paths_explorer__compass.png" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #0a2218; border-radius: 6px;"/&gt;&lt;/a&gt;
+&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img alt="One path, Regenerative local economies, shown as a large card below two ideas it is in tension with (opens the explorer)" src="https://www.gregdetre.com/blog/images/fifty_paths_explorer__wander.png" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #03140c; border-radius: 6px;"/&gt;&lt;/a&gt;
+&lt;a href="https://claude.ai/artifact/D2ECQfQ5wrbS54MA3GThpA" style="display: block; border-bottom: none; text-decoration: none;"&gt;&lt;img alt="Summary of what pushes toward Commons-based production, what is in the way, and what it could lead to (opens the explorer)" src="https://www.gregdetre.com/blog/images/fifty_paths_explorer__get_there.png" style="width: 100%; aspect-ratio: 7 / 5; object-fit: contain; margin: 0; background: #0a2218; border-radius: 6px;"/&gt;&lt;/a&gt;
 &lt;/div&gt;
-
 &lt;p&gt;All of the core ideas are Ed's, so start with &lt;a href="https://eddowding.com/fifty-paths-through-the-ai-displacement/"&gt;his essay&lt;/a&gt;. My goal with the explorer was a combination of exploring those ideas and exploring new interfaces for thinking. It's an unofficial experiment: the links between ideas, the chart positions and the research notes are Claude's interpretations, not Ed's.&lt;/p&gt;
-&lt;p&gt;See also: &lt;a href="/blog/what-will-ai-do-to-jobs/"&gt;What will AI do to jobs?&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;See also: &lt;a href="https://www.gregdetre.com/blog/what-will-ai-do-to-jobs/"&gt;What will AI do to jobs?&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;(Claude drafted this short post, based on the notes in the explorer.)&lt;/em&gt;&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/fifty-paths-through-the-ai-displacement-an-interactive-explorer/"/>
     <summary>An interactive way to explore Ed Dowding's essay on fifty possible paths through AI-driven job displacement.</summary>
@@ -220,7 +217,7 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Seniority&lt;/strong&gt;: Junior programmers seem most positive about AI, because it levels the playing field for them. Senior programmers seem pretty positive, because their experience &amp;amp; judgment enables them to make effective architecture decisions, without having to worry about semicolons), while mid-level programmers are most negative, because it threatens the craft and low-level skill on which their pride and economic value sit. see (&lt;a href="https://www.wired.com/story/how-software-engineers-coders-actually-use-ai/"&gt;"Does experience affect attitude?"&lt;/a&gt;)&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img alt="Does experience affect attitude" src="/blog/images/does_experience_affect_attitude.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Does experience affect attitude" src="https://www.gregdetre.com/blog/images/does_experience_affect_attitude.png"/&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Expertise&lt;/strong&gt;: This is part of what I'd guess explains the apparent &lt;a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"&gt;&lt;em&gt;drop&lt;/em&gt; in productivity when using AI tools in a recent (mid-2025) study&lt;/a&gt;. Expert AI-assisted programming will involve &lt;a href="https://www.makingdatamistakes.com/ai-first-development/"&gt;un-learning a lot of existing behaviours &amp;amp; skills, and replacing them with new ones&lt;/a&gt;.&lt;/p&gt;
@@ -256,7 +253,7 @@
 &lt;p&gt;We might even try and quantify aspects of the learner’s behaviour with automated LLM evals, e.g. whether the learner is exhibiting curiosity, or asking good questions.&lt;/p&gt;
 &lt;p&gt;Of course, even if we could measure all these dimensions at a given moment, it’s not easy to tell how much to attribute changes over time to the teacher. We have expensive gold-standard measurements (e.g. longitudinal between-subject AB tests/RCTs), but we can't run these very often. So in practice, we have to rely mostly on cheap &amp;amp; immediate automated evaluations, after validating them occasionally against the gold standard - kinda like applying the &lt;a href="https://en.wikipedia.org/wiki/Cosmic_distance_ladder"&gt;cosmic distance ladder&lt;/a&gt; approach to product development, where we try and find a chain of proximal measures that ladder up to our expensive, gold-standard distal measure.&lt;/p&gt;
 &lt;h2 id="measuring-simulated-learner-performance"&gt;Measuring simulated-learner performance&lt;/h2&gt;
-&lt;p&gt;&lt;a href="/blog/ai-education/what-new-developments-will-we-need-for-personalised-relevant-one-to-one-ai-tutoring/#developing-an-explicit-model-of-the-student"&gt;If we had a great model of the learner&lt;/a&gt;, we could make the model-of-the-student take the exams as a proxy!&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.gregdetre.com/blog/ai-education/what-new-developments-will-we-need-for-personalised-relevant-one-to-one-ai-tutoring/#developing-an-explicit-model-of-the-student"&gt;If we had a great model of the learner&lt;/a&gt;, we could make the model-of-the-student take the exams as a proxy!&lt;/p&gt;
 &lt;h2 id="measuring-teacher-performance"&gt;Measuring teacher performance&lt;/h2&gt;
 &lt;p&gt;We can also try and measure the teacher’s behaviour, as in the LearnLM paper, where the model is tuned towards important dimensions, like “be encouraging”, “don’t give away the answer prematurely”, and “keep the learner on track”.&lt;/p&gt;
 &lt;p&gt;Beyond these, there are many lower-level pedagogical best practices we might consider, e.g. encouraging an &lt;a href="https://web.archive.org/web/20070317194011/http://www.stanfordalumni.org/news/magazine/2007/marapr/features/dweck.html"&gt;incremental mindset&lt;/a&gt;, making the content &lt;a href="https://www.memrise.com/blog/how-to-use-mnemonics-to-remember-new-vocabulary"&gt;memorable&lt;/a&gt;, applying a &lt;a href="https://www.notion.so/230422-Newspeak-House-Hackathon-with-Peppe-Cesar-Greg-2c73fa13af404c70b03263bf56124810?pvs=21"&gt;spiral curriculum&lt;/a&gt;, use of analogies and examples, etc.&lt;/p&gt;
@@ -711,7 +708,7 @@
 &lt;p&gt;Start a list of 'Small wins' of your own, and add the first item to it.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;hr /&gt;
+&lt;hr/&gt;
 &lt;p&gt;In &lt;a href="https://blog.strategicedge.co.uk/2017/02/small-wins-23.html"&gt;grateful homage to Nicholas Bate&lt;/a&gt;.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/small-wins/"/>
     <summary>Ten simple actions that can brighten your day, from learning song lyrics to waterproofing your favorite shoes. Small changes that create disproportionate satisfaction in daily life.</summary>
@@ -755,7 +752,7 @@
     <updated>2016-02-16T00:00:00+00:00</updated>
     <content type="html">&lt;p&gt;&lt;em&gt;[Reposted from https://medium.com/we-are-big-health/chatbots-from-rogerian-psychotherapists-to-cognitive-behavioral-therapists-237c2ee3cfb6]&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;I've been obsessed by chatbots ever since I first played around with an Eliza clone that shipped with my Soundblaster sound card at the age of 12. I taught myself to program because I so badly wanted to build a chatbot of my own. My first efforts were very simple - they matched keywords in the user's input, and picked at random from a bag of canned responses. It worked as well as you'd expect.&lt;/p&gt;
-&lt;p&gt;The more I scratched at this problem over the years, &lt;a href="/2006/04/18/the-turing-tournament-a-proposal-for-a-reformulation-of-the-turing-test/"&gt;the deeper I realized it to be&lt;/a&gt;. Even as we recognise the deficiencies of the Turing Test, we must also recognise its genius - it is a necessary but not sufficient test of intelligence. In other words, it's just too dang hard and too specific (see &lt;a href="http://lead.u-bourgogne.fr/people/french/turing.pdf"&gt;Robert French's brilliant 'Subcognition and the Limits of the Turing Test'&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;The more I scratched at this problem over the years, &lt;a href="https://www.gregdetre.com/2006/04/18/the-turing-tournament-a-proposal-for-a-reformulation-of-the-turing-test/"&gt;the deeper I realized it to be&lt;/a&gt;. Even as we recognise the deficiencies of the Turing Test, we must also recognise its genius - it is a necessary but not sufficient test of intelligence. In other words, it's just too dang hard and too specific (see &lt;a href="http://lead.u-bourgogne.fr/people/french/turing.pdf"&gt;Robert French's brilliant 'Subcognition and the Limits of the Turing Test'&lt;/a&gt;).&lt;/p&gt;
 &lt;p&gt;So, with a familiar sense of futility and excitement, I joined forces with Helena, Jess and Brandon to build a Slack-chatbot version of Sleepio's The Prof in our first Hackathon. We had two days from start to finish.&lt;/p&gt;
 &lt;p&gt;Now, the real version of The Prof is our animated Scottish sleep expert, powered by complex algorithms that took years to build. He features in our full Sleepio product and scientific papers, personalizing his advice for each user, and has been tweaked, tested and polished to a high sheen.&lt;/p&gt;
 &lt;p&gt;We decided from the get-go that The Profbot, his Slack-chatbot little brother, was going to be a considerably scruffier character.&lt;/p&gt;
@@ -949,8 +946,8 @@
     <id>https://www.gregdetre.com/blog/barcamp-tampa-2015/</id>
     <title>Presentations at BarCamp Tampa 2015</title>
     <updated>2015-10-17T00:00:00+01:00</updated>
-    <content type="html">&lt;p&gt;&lt;a href="/wp-content/uploads/2015/10/presentation-barcamp-tampa-python-151017.pdf"&gt;Unit testing in Python  - better code faster&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="/wp-content/uploads/2015/10/presentation-barcamp-tampa-replatforming-1510172.pdf"&gt;The best way to kill and bury your crusty old PHP system&lt;/a&gt; - replatforming a legacy system without your users noticing.&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;a href="https://www.gregdetre.com/wp-content/uploads/2015/10/presentation-barcamp-tampa-python-151017.pdf"&gt;Unit testing in Python  - better code faster&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.gregdetre.com/wp-content/uploads/2015/10/presentation-barcamp-tampa-replatforming-1510172.pdf"&gt;The best way to kill and bury your crusty old PHP system&lt;/a&gt; - replatforming a legacy system without your users noticing.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/barcamp-tampa-2015/"/>
     <summary>Two presentations from BarCamp Tampa 2015: mastering Python unit testing for better code, and killing your crusty old PHP system through seamless replatforming.</summary>
     <published>2015-10-17T00:00:00+01:00</published>
@@ -1073,8 +1070,8 @@
 &lt;p&gt;Tagging provides an alternate system. Tags are a lot like folders, except that things can belong to multiple tags. However, but the tags can't themselves belong to anything. So you have just one level of organisation with no nesting.&lt;/p&gt;
 &lt;p&gt;The main problem with single-level tagging is that it's too simple. We want to be able to use fine-grained categories (e.g. 'lesser spotted greeb') that themselves belong to higher-level categories (e.g. 'greeb', or even 'bird' or 'animal'). But we said that tags can't themselves belong to tags.&lt;/p&gt;
 &lt;p&gt;Described like this, perhaps the solution will seem obvious to you too. We want things to belong to multiple tags, and for those tags to sometimes belong to other tags.&lt;/p&gt;
-&lt;p&gt;I built this into &lt;a href="/software/freex/"&gt;Emacs Freex&lt;/a&gt;, my note-taking system.&lt;/p&gt;
-&lt;p&gt;For instance, I have tagged this blog post with '&lt;a href="/tag/tagging/"&gt;Tagging&lt;/a&gt;' and '&lt;a href="/software/freex/"&gt;Emacs Freex&lt;/a&gt;'. In turn '&lt;a href="/software/freex/"&gt;Emacs Freex&lt;/a&gt;' is tagged with '&lt;a href="/software/"&gt;Software&lt;/a&gt;'. So I can find this blog post later in various ways, including by intersecting '&lt;a href="/tag/tagging/"&gt;Tagging&lt;/a&gt;' and '&lt;a href="/software/"&gt;Software&lt;/a&gt;'.  &lt;/p&gt;
+&lt;p&gt;I built this into &lt;a href="https://www.gregdetre.com/software/freex/"&gt;Emacs Freex&lt;/a&gt;, my note-taking system.&lt;/p&gt;
+&lt;p&gt;For instance, I have tagged this blog post with '&lt;a href="https://www.gregdetre.com/tag/tagging/"&gt;Tagging&lt;/a&gt;' and '&lt;a href="https://www.gregdetre.com/software/freex/"&gt;Emacs Freex&lt;/a&gt;'. In turn '&lt;a href="https://www.gregdetre.com/software/freex/"&gt;Emacs Freex&lt;/a&gt;' is tagged with '&lt;a href="https://www.gregdetre.com/software/"&gt;Software&lt;/a&gt;'. So I can find this blog post later in various ways, including by intersecting '&lt;a href="https://www.gregdetre.com/tag/tagging/"&gt;Tagging&lt;/a&gt;' and '&lt;a href="https://www.gregdetre.com/software/"&gt;Software&lt;/a&gt;'.  &lt;/p&gt;
 &lt;p&gt;This gives you the best of both worlds: things belong to multiple categories, along with a hierarchy of categories.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/two-level-tagging/"/>
     <summary>What if you could combine the flexibility of tags with the organization of folders? Two-level tagging lets items belong to multiple categories and creates hierarchies between those categories.</summary>
@@ -1086,7 +1083,7 @@
     <updated>2013-09-27T00:00:00+01:00</updated>
     <content type="html">&lt;p&gt;When it comes to tools, I am a hedgehog rather than a fox. I like to have a small number of tools, and to know them well.&lt;/p&gt;
 &lt;p&gt;I recently resolved to start writing again. But I decided that I needed to sharpen my pencils first.&lt;/p&gt;
-&lt;p&gt;I have &lt;a href="/2007/09/12/entangling-the-ground-and-cloud/"&gt;plans on how publishing and sharing should work&lt;/a&gt;. Grand plans. Too grand, perhaps.&lt;/p&gt;
+&lt;p&gt;I have &lt;a href="https://www.gregdetre.com/2007/09/12/entangling-the-ground-and-cloud/"&gt;plans on how publishing and sharing should work&lt;/a&gt;. Grand plans. Too grand, perhaps.&lt;/p&gt;
 &lt;p&gt;So for now, I wrote something simple for myself. Now I can type away, press buttons... publish.&lt;/p&gt;
 &lt;p&gt;If you like Emacs, Python and Wordpress, this might be interesting to you too. If not, it certainly won't be.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/gregdetre/wordpress-python-emacs"&gt;wordpress-python-emacs GitHub repository&lt;/a&gt;&lt;/p&gt;
@@ -1103,7 +1100,7 @@
     <id>https://www.gregdetre.com/blog/final-dissertation/</id>
     <title>Final dissertation</title>
     <updated>2013-01-07T00:00:00+00:00</updated>
-    <content type="html">&lt;p&gt;I realized I never uploaded the final version of my dissertation, '&lt;a href="/research/dissertation - after revisions - 100503.pdf"&gt;Weakening memories by half-remembering them&lt;/a&gt;'.&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;I realized I never uploaded the final version of my dissertation, '&lt;a href="https://www.gregdetre.com/research/dissertation - after revisions - 100503.pdf"&gt;Weakening memories by half-remembering them&lt;/a&gt;'.&lt;/p&gt;</content>
     <link href="https://www.gregdetre.com/blog/final-dissertation/"/>
     <published>2013-01-07T00:00:00+00:00</published>
   </entry>
@@ -1169,17 +1166,17 @@
     <id>https://www.gregdetre.com/blog/startup-thinking-the-people-who-have-most-influenced-my-thinking-on-startups/</id>
     <title>Startup thinking - the people who have most influenced my thinking on startups.</title>
     <updated>2011-01-09T00:00:00+00:00</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Steve Blank and Eric Ries&lt;/strong&gt;  &lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;strong&gt;Steve Blank and Eric Ries&lt;/strong&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="http://steveblank.com/"&gt;Steve Blank&lt;/a&gt; teaches entrepreneurship at the Haas Business School in Berkeley, but has a pretty serious pedigree as a tech entrepreneur himself. I'm ashamed to admit that I still haven't read The 4 Steps to the Epiphany, but I've read most of what he's posted online.  &lt;/p&gt;
 &lt;p&gt;&lt;a href="http://www.startuplessonslearned.com/"&gt;Eric Ries&lt;/a&gt; is a protege of Steve Blank's, applies and develops many of the same 'lean' ideas, and focuses specifically on web startups.  &lt;/p&gt;
 &lt;p&gt;See the links for both &lt;a href="http://platformsandnetworks.blogspot.com/2011/01/launching-tech-ventures-part-iv.html"&gt;Steve Blank and Eric Ries here&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;---- &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Paul Graham&lt;/strong&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Paul Graham&lt;/strong&gt; &lt;/p&gt;
 &lt;p&gt;He's a tour de force and a hero of mine. One of the early proponents of 'release early, iterate often'.  &lt;/p&gt;
 &lt;p&gt;http://www.paulgraham.com/start.html  &lt;/p&gt;
 &lt;p&gt;http://www.foxbusiness.com/search-results/m/25897600/funding-tech-start-ups.htm  &lt;/p&gt;
 &lt;p&gt;---- &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Joel Spolsky&lt;/strong&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Joel Spolsky&lt;/strong&gt; &lt;/p&gt;
 &lt;p&gt;These are my favorite as they relate to HR:  &lt;/p&gt;
 &lt;p&gt;http://www.joelonsoftware.com/articles/GuerrillaInterviewing3.html  &lt;/p&gt;
 &lt;p&gt;http://www.joelonsoftware.com/navLinks/fog0000000262.html&lt;/p&gt;</content>
@@ -1202,7 +1199,7 @@
     <title>Get your users to tell you what they really want</title>
     <updated>2010-12-21T00:00:00+00:00</updated>
     <content type="html">&lt;p&gt;We're building &lt;a href="http://www.memrise.com/"&gt;a site that we want people to love using&lt;/a&gt;, so we want as much feedback on it as we can get. From the get-go, we've had a big red &lt;a href="http://www.uservoice.com/"&gt;UserVoice 'Feedback'&lt;/a&gt; button on the lefthand site of every page. But only a tiny proportion of our users ever suggested, voted or commented on an idea.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="" src="/img/blog/uservoice_box.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://www.gregdetre.com/img/blog/uservoice_box.png"/&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;The red Feedback button was ubiquitous, but I bet that made it effectively invisible. Our feedback box is a straightforward text box that gets presented opportunely and prominently at the end of every learning session, at a moment when people will be most likely to have something they want to tell us.  &lt;/p&gt;
@@ -1257,20 +1254,20 @@
     <updated>2010-12-18T00:00:00+00:00</updated>
     <content type="html">&lt;p&gt;Someone asked me recently about getting their own domain name and setting up a website. I'm not very good at this stuff, but I have been through it once or twice, so I thought I'd at least offer this up in case it's useful.  &lt;/p&gt;
 &lt;p&gt;Let's say you want to buy &lt;em&gt;example.com&lt;/em&gt;, and set it up as a series of static informational pages about &lt;em&gt;Example Business Inc&lt;/em&gt;, along with &lt;em&gt;@example.com&lt;/em&gt; email addresses. There are (at least) 3 ways you can go:  &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;1) the standard method&lt;/strong&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1) the standard method&lt;/strong&gt; &lt;/p&gt;
 &lt;p&gt;- Grab the domain from &lt;a href="http://www.godaddy.com/"&gt;GoDaddy&lt;/a&gt; (or any other domain name registrar - they all do basically the same thing). It'll cost you $10-20 for a year or two  &lt;/p&gt;
 &lt;p&gt;- Then you need to find a place to host your site (e.g. &lt;a href="http://www.rackspace.com/index.php"&gt;Rackspace&lt;/a&gt;, &lt;a href="http://www.dreamhost.com/"&gt;Dreamhost&lt;/a&gt;). You'd spend c. $10/month to rent space on a server, point your new domain name to the server's IP address, write and upload some html and images, and away you go.  &lt;/p&gt;
 &lt;p&gt;- You then need to set up email addresses. If it's GoDaddy, I think you'll be able to set it up to forward your email to an existing account without too much trouble.  &lt;/p&gt;
 &lt;p&gt;- This is what i had to do with &lt;a href="http://www.memrise.com/"&gt;Memrise&lt;/a&gt; because I wanted control over everything. Honestly, it was much much more complicated than i had anticipated to figure it all out.  &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;option 2) use Google&lt;/strong&gt;  &lt;/p&gt;
-&lt;p&gt;- Use Google to &lt;a href="https://www.google.com/a/cpanel/domain/new"&gt;register your domain name&lt;/a&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;option 2) use Google&lt;/strong&gt; &lt;/p&gt;
+&lt;p&gt;- Use Google to &lt;a href="https://www.google.com/a/cpanel/domain/new"&gt;register your domain name&lt;/a&gt; &lt;/p&gt;
 &lt;p&gt;- I think that'll automatically set you up with &lt;a href="http://www.google.com/apps/"&gt;Google Apps&lt;/a&gt; (custom Gmail, Calendar, Sites, Blogger, Docs etc.) for free.  &lt;/p&gt;
 &lt;p&gt;- Then you can set up the design and content of the pages of your website with &lt;a href="https://sites.google.com/"&gt;Google Sites&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;- So then you'd all use a custom Gmail interface to check your &lt;em&gt;@example.com&lt;/em&gt; address, and have access to &lt;em&gt;blog.example.com&lt;/em&gt;, &lt;em&gt;calendar.example.com&lt;/em&gt; etc. I'm a big fan of Google Apps.  &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;option 3) Weebly (or some equivalent competitor)&lt;/strong&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;option 3) Weebly (or some equivalent competitor)&lt;/strong&gt; &lt;/p&gt;
 &lt;p&gt;- Besides Google, there are a variety of companies that help build a site. I've heard good things about &lt;a href="http://www.weebly.com/"&gt;Weebly&lt;/a&gt;, but haven't closely investigated it for myself.  &lt;/p&gt;
 &lt;p&gt;- Much like Google Sites, it looks like they'll &lt;a href="http://www.weebly.com/features.html"&gt;do most of what you'd wan&lt;/a&gt;t: help with design templates, deal with the hosting, potentially help with domain names, and a bunch of other stuff. Nice!  &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Conclusions:&lt;/strong&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Conclusions:&lt;/strong&gt; &lt;/p&gt;
 &lt;p&gt;- As long as your needs are simple, I would consider the Google/Weebly approach, since I think it'll be the most straightforward.  &lt;/p&gt;
 &lt;p&gt;- Down the line, if you decide that you want to build something more complicated and interactive, you can always hire a programmer and switch from Google/Weebly to your own hosting set up.  &lt;/p&gt;
 &lt;p&gt;- If you have someone to help who enjoys techie stuff or has set up their own site before, then setting things up with GoDaddy and your own hosting will probably go smoothly. But otherwise, a company like Google or Weebly that'll do 90% of the work for you, so you can focus on building a great site :)&lt;/p&gt;</content>
@@ -1349,7 +1346,7 @@
     <content type="html">&lt;p&gt;&lt;em&gt;God, grant me the serenity&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;To accept the things I cannot change;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Courage to change the things I can;&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;And wisdom to know the difference.&lt;/em&gt;  &lt;/p&gt;
+&lt;p&gt;&lt;em&gt;And wisdom to know the difference.&lt;/em&gt; &lt;/p&gt;
 &lt;p&gt;With the support of those around me, I can struggle to be courageous.  &lt;/p&gt;
 &lt;p&gt;I believe I can summon forth the serenity.  &lt;/p&gt;
 &lt;p&gt;But where does the wisdom come from?&lt;/p&gt;</content>
@@ -1400,7 +1397,7 @@
 &lt;p&gt;- At the beginning of the conversation, we all put our iPhones on the table, and fire up the Inforager app.  &lt;/p&gt;
 &lt;p&gt;- Inforager is listening to us, uploading the audio of our conversation to voice-recognizing clouds.  &lt;/p&gt;
 &lt;p&gt;- It runs dozens of google searches continually in the background, displaying result-snippet-bubbles that float past, driven by the whorls and eddies of our conversation. While we're talking about the beardy guy with the Greek name in The Hangover, a bubble for 'Zach Galifianakis - IMDb' looms large, only to be nudged offscreen as we move to debating whether the 'candied sunchokes' on the restaurant menu are likely to taste more like sunflowers or artichokes, while the other half of the table engages in a dialog on the nature of catnip.  &lt;/p&gt;
-&lt;p&gt;In other words, the answers to questions we have are being provided in real time in response to our conversation. &lt;em&gt;This frees us up to talk about what matters.&lt;/em&gt;  &lt;/p&gt;
+&lt;p&gt;In other words, the answers to questions we have are being provided in real time in response to our conversation. &lt;em&gt;This frees us up to talk about what matters.&lt;/em&gt; &lt;/p&gt;
 &lt;p&gt;---- &lt;/p&gt;
 &lt;p&gt;Technical notes:  &lt;/p&gt;
 &lt;p&gt;- If multiple people at the same table were calling Inforager, it would use the multiple sound sources to do a better job of distinguishing voices and improving audio quality.  &lt;/p&gt;

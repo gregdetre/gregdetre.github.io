@@ -3,3 +3,12 @@ obsolete/
 .DS_Store
 backup/
 
+# Tag pages, not backups
+!/tag/backup/
+!/tag/obsolete/
+
+# Built, but left off the site on purpose. Only an exact path counts: any other file that
+# the patterns above catch stops the publish.
+/home/greg/docs/drafts/html/collaborativefiltering-html/index.html
+/img/blog/obsolete/img_0741.jpg
+/img/blog/obsolete/img_0744.jpg

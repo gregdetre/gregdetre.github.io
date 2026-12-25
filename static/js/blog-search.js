@@ -142,33 +142,37 @@
         state.q = fromUrl.q || '';
         state.tags = (fromUrl.tags || []).filter((t) => allTags.includes(t.toLowerCase()));
         input.value = state.q;
-        renderChips(chipsEl, state.tags, function (idx) {
+
+        function apply() {
+            filterList(items, state.q, state.tags);
+            writeParams(state.q, state.tags);
+        }
+
+        function removeTag(idx) {
             if (idx === 'all') { state.tags = []; }
             else { state.tags.splice(idx, 1); }
-            renderChips(chipsEl, state.tags, arguments.callee);
-            filterList(items, state.q, state.tags);
-            writeParams(state.q, state.tags);
-        });
+            renderChips(chipsEl, state.tags, removeTag);
+            apply();
+        }
+
+        function pickTag(tag) {
+            if (!state.tags.includes(tag)) state.tags.push(tag);
+            input.value = '';
+            state.q = '';
+            renderChips(chipsEl, state.tags, removeTag);
+            apply();
+            showSuggestions();
+        }
+
+        function showSuggestions() {
+            renderSuggestions(suggestEl, suggestTags(allTags, state.q, state.tags), pickTag);
+        }
+
+        renderChips(chipsEl, state.tags, removeTag);
 
         const update = debounce(function () {
-            filterList(items, state.q, state.tags);
-            writeParams(state.q, state.tags);
-            const sug = suggestTags(allTags, state.q, state.tags);
-            renderSuggestions(suggestEl, sug, function (tag) {
-                if (!state.tags.includes(tag)) state.tags.push(tag);
-                input.value = '';
-                state.q = '';
-                renderChips(chipsEl, state.tags, function (idx) {
-                    if (idx === 'all') { state.tags = []; }
-                    else { state.tags.splice(idx, 1); }
-                    renderChips(chipsEl, state.tags, arguments.callee);
-                    filterList(items, state.q, state.tags);
-                    writeParams(state.q, state.tags);
-                });
-                filterList(items, state.q, state.tags);
-                writeParams(state.q, state.tags);
-                renderSuggestions(suggestEl, [], function () { });
-            });
+            apply();
+            showSuggestions();
         }, 120);
 
         input.addEventListener('input', function () {
@@ -180,16 +184,14 @@
             if (e.key === 'Escape') {
                 input.value = '';
                 state.q = '';
-                renderSuggestions(suggestEl, [], function () { });
+                showSuggestions();
                 update();
             }
         });
 
         // Initial apply
         filterList(items, state.q, state.tags);
-        if (state.q) {
-            renderSuggestions(suggestEl, suggestTags(allTags, state.q, state.tags), function () { });
-        }
+        showSuggestions();
     }
 
     if (document.readyState === 'loading') {
